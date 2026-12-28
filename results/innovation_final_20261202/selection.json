@@ -1,0 +1,97 @@
+{
+  "chosen": {
+    "MovieLens_1M": {
+      "family": "ridge",
+      "variant": "fixed",
+      "ridge": 100.0,
+      "alpha": 0.1,
+      "tau": 20.0,
+      "gate": "fixed",
+      "dev_ndcg50": 0.2935462143612047
+    },
+    "Grocery_and_Gourmet_Food": {
+      "family": "cosine",
+      "variant": "fixed",
+      "alpha": 0.2,
+      "tau": 20.0,
+      "gate": "fixed",
+      "dev_ndcg50": 0.06716910818079809
+    }
+  },
+  "validation_choices": {
+    "MovieLens_1M": [
+      {
+        "family": "cosine",
+        "variant": "adaptive",
+        "alpha": 0.0,
+        "tau": 20.0,
+        "gate": "fixed",
+        "dev_ndcg50": 0.28420777436805766
+      },
+      {
+        "family": "cosine",
+        "variant": "fixed",
+        "alpha": 0.0,
+        "tau": 20.0,
+        "gate": "fixed",
+        "dev_ndcg50": 0.28420777436805766
+      },
+      {
+        "family": "ridge",
+        "variant": "adaptive",
+        "ridge": 100.0,
+        "alpha": 0.1,
+        "tau": 100.0,
+        "gate": "adaptive",
+        "dev_ndcg50": 0.2932677861077669
+      },
+      {
+        "family": "ridge",
+        "variant": "fixed",
+        "ridge": 100.0,
+        "alpha": 0.1,
+        "tau": 20.0,
+        "gate": "fixed",
+        "dev_ndcg50": 0.2935462143612047
+      }
+    ],
+    "Grocery_and_Gourmet_Food": [
+      {
+        "family": "cosine",
+        "variant": "adaptive",
+        "alpha": 0.2,
+        "tau": 20.0,
+        "gate": "adaptive",
+        "dev_ndcg50": 0.06709853556921298
+      },
+      {
+        "family": "cosine",
+        "variant": "fixed",
+        "alpha": 0.2,
+        "tau": 20.0,
+        "gate": "fixed",
+        "dev_ndcg50": 0.06716910818079809
+      },
+      {
+        "family": "ridge",
+        "variant": "adaptive",
+        "ridge": 100.0,
+        "alpha": 0.4,
+        "tau": 20.0,
+        "gate": "adaptive",
+        "dev_ndcg50": 0.06658505714196282
+      },
+      {
+        "family": "ridge",
+        "variant": "fixed",
+        "ridge": 100.0,
+        "alpha": 0.4,
+        "tau": 20.0,
+        "gate": "fixed",
+        "dev_ndcg50": 0.06662781418473
+      }
+    ]
+  },
+  "selection_uses": "only three-seed mean dev NDCG@50; no new test score inspected",
+  "frozen_at": "2026-12-02T15:15:42+0800"
+}
